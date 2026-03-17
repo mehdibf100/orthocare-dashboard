@@ -21,7 +21,6 @@ const api = {
 // ─── LIGHT BLUE & WHITE THEME ─────────────────────────────────────────────────
 const PRIMARY   = "#1e6fff";   // bleu principal
 const PRIMARY_L = "#e8f0fe";   // bleu très clair (fond badges, hover)
-const PRIMARY_D = "#1557d6";   // bleu foncé (hover boutons)
 const BG        = "#f0f4ff";   // fond général légèrement bleuté
 const WHITE     = "#ffffff";   // cartes
 const BORDER    = "#d0daf5";   // bordures
@@ -29,7 +28,6 @@ const TEXT      = "#0f1f4b";   // texte principal (bleu marine)
 const MUTED     = "#6b7db3";   // texte secondaire
 const SUCCESS   = "#16a34a";
 const DANGER    = "#dc2626";
-const COLORS    = [PRIMARY, "#06b6d4", "#8b5cf6", "#f59e0b", "#ef4444"];
 
 // ─── REUSABLE ────────────────────────────────────────────────────────────────
 const Badge = ({ color, bg, children }) => (
